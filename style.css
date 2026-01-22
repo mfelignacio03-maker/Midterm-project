@@ -1,0 +1,53 @@
+body {
+    background-color: rgb(29, 14, 43);
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+h1 {
+    color: rgb(119, 29, 89);
+    font-family: cursive;
+    text-align: center;
+
+}
+
+
+img {
+    width: 200px;
+    margin: auto;
+    display: block;
+
+
+}
+
+p {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: antiquewhite;
+    text-align: center;
+}
+
+h2 {
+    color: rgb(119, 29, 89);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+ul {
+    color: antiquewhite;
+
+}
+
+button {
+    background-color: blueviolet;
+    border-radius: 5px;
+    color: antiquewhite;
+    width: 100px;
+    ;
+    padding: 10px;
+    border-top-color: aqua;
+    border-left-color: burlywood;
+    border-right-color: #00ff15;
+    border-bottom-color: rgb(255, 75, 75);
+    margin: auto;
+    display: block;
+}
